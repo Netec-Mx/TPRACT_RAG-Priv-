@@ -1,0 +1,15 @@
+<!-- Permite marcar las casillas de las listas de verificación y guarda las marcas en este navegador -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var cajas = document.querySelectorAll("input.task-list-item-checkbox");
+  cajas.forEach(function (caja, i) {
+    var clave = "checklist:" + location.pathname + ":" + i;
+    caja.removeAttribute("disabled");
+    caja.style.cursor = "pointer";
+    try { caja.checked = localStorage.getItem(clave) === "1"; } catch (e) {}
+    caja.addEventListener("change", function () {
+      try { localStorage.setItem(clave, caja.checked ? "1" : "0"); } catch (e) {}
+    });
+  });
+});
+</script>

@@ -18,11 +18,11 @@ Aplicar y evaluar un flujo RAG de auditoría documental que recupere evidencia r
 
 ## Antes de comenzar
 
-El laboratorio utiliza **Python 3.11/3.12**, **Visual Studio Code**, **Jupyter** y las bibliotecas incluidas en [requirements.txt](https://netec-mx.github.io/TPRACT_RAG-Priv-/Capitulo01/materiales/vistas/requirements.txt.html). Se utiliza **Microsoft 365 Copilot Chat Básico** para redactar y contrastar manualmente respuestas basadas en los fragmentos recuperados.
+El equipo ya viene preparado según los [Prerrequisitos](Prerrequisitos.md). El laboratorio utiliza **Python 3.11.9**, **Visual Studio Code**, **Jupyter** y las bibliotecas incluidas en [requirements.txt](https://netec-mx.github.io/TPRACT_RAG-Priv-/Capitulo01/materiales/vistas/requirements.txt.html). Se utiliza **Microsoft 365 Copilot Chat Básico** para redactar y contrastar manualmente respuestas basadas en los fragmentos recuperados.
 
-1. En VS Code abra **File > Open Folder** y seleccione `Capitulo01/materiales`.
-2. Consulte la [vista del notebook](https://netec-mx.github.io/TPRACT_RAG-Priv-/Capitulo01/materiales/vistas/01_auditoria_rag_produccion.ipynb.html), use **Descargar notebook para VS Code** y abra el archivo descargado en VS Code dentro de `Capitulo01/materiales`.
-3. Seleccione el kernel Python del curso.
+1. En VS Code abra **Archivo > Abrir carpeta** (File > Open Folder) y seleccione `C:\Taller\Capitulo01\materiales`.
+2. En el panel izquierdo abra `01_auditoria_rag_produccion.ipynb`. Si quiere leerlo antes, consulte la [vista del notebook](https://netec-mx.github.io/TPRACT_RAG-Priv-/Capitulo01/materiales/vistas/01_auditoria_rag_produccion.ipynb.html).
+3. Haga clic en **Seleccionar kernel**, elija **Entornos de Python** y después **Python 3.11** (versión 3.11.9).
 4. Ejecute las celdas en orden con **Shift+Enter**. Modifique los parámetros identificados con **MODIFIQUE AQUÍ** y complete las interpretaciones dentro del notebook.
 5. Guarde su trabajo con **Ctrl+S**.
 
@@ -84,7 +84,7 @@ El **notebook** incluye los espacios titulados *Interpretación 1* a *Interpreta
 
 **Qué realizará:** comprobar las dependencias y reconocer el expediente.
 
-1. Ejecute la primera celda del notebook. `%pip install -r requirements.txt --progress-bar on` verifica los paquetes y utiliza las versiones compatibles ya disponibles; instala las dependencias necesarias en el kernel cuando corresponde.
+1. Ejecute la primera celda del notebook. `%pip install -r requirements.txt --progress-bar on --disable-pip-version-check` confirma que las bibliotecas ya instaladas tienen las versiones de `requirements.txt`. Lo normal es que cada línea diga `Requirement already satisfied`; no hace falta actualizar nada.
 2. Ejecute la celda de carga. Confirmará **8 documentos, 33 fragmentos citables y 7 casos**.
 3. Observe las tres tablas: catálogo de versiones; casos de auditoría; y párrafos originales que establecen **15 minutos** y **30 minutos** de inactividad.
 4. Abra en `documentos/` los archivos [EST-SEG-009_v2.1.md](https://netec-mx.github.io/TPRACT_RAG-Priv-/Capitulo01/materiales/vistas/EST-SEG-009_v2.1.md.html) y [MAN-OPS-011_v2.3.md](https://netec-mx.github.io/TPRACT_RAG-Priv-/Capitulo01/materiales/vistas/MAN-OPS-011_v2.3.md.html) para comprobar la diferencia directamente.
@@ -209,10 +209,10 @@ La carpeta `materiales/resultados/` se crea durante la ejecución. Contendrá:
 
 | Situación | Comprobación recomendada |
 |---|---|
-| VS Code vuelve a solicitar el kernel | Verifique las extensiones Python/Jupyter y la instalación de `ipykernel` en el intérprete seleccionado. |
+| VS Code vuelve a solicitar el kernel | Elija **Python 3.11** (3.11.9). Si no aparece, avise al instructor: el equipo debe prepararse con los [Prerrequisitos](Prerrequisitos.md). |
 | Una biblioteca no se puede importar | Revise [requirements.txt](https://netec-mx.github.io/TPRACT_RAG-Priv-/Capitulo01/materiales/vistas/requirements.txt.html) y el repositorio de paquetes autorizado por TI. |
 | No se encuentran los materiales | Abra la carpeta completa `Capitulo01/materiales` antes de ejecutar la primera celda. |
-| Se detecta una diferencia de integridad SHA-256 | Restaure el documento original y vuelva a ejecutar la carga. |
+| Se detecta una diferencia de integridad SHA-256 | Restaure el documento original y vuelva a ejecutar la carga. Si fallan todos los documentos, los materiales se copiaron con `git clone`: avise al instructor para copiarlos desde el ZIP ([Prerrequisitos](Prerrequisitos.md), paso 9). |
 | Una consulta recupera poca evidencia | Compare `TOP_K`, el presupuesto de contexto y las consultas por subtema. |
 | Copilot genera una conclusión distinta | Identifique la afirmación discutida y compruebe sus referencias en los documentos. |
 

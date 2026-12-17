@@ -7818,8 +7818,8 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="0.-Preparar-el-entorno-y-conocer-el-expediente-%E2%80%94-5-min">0. Preparar el entorno y conocer el expediente — 5 min<a class="anchor-link" href="#0.-Preparar-el-entorno-y-conocer-el-expediente-%E2%80%94-5-min">¶</a></h2><h3 id="0A.-Bibliotecas-del-laboratorio">0A. Bibliotecas del laboratorio<a class="anchor-link" href="#0A.-Bibliotecas-del-laboratorio">¶</a></h3><p>Abre <strong><code>Capitulo01/materiales</code></strong> en Visual Studio Code y, dentro de esa carpeta, abre este notebook. Selecciona el kernel de Python del curso.</p>
-<p>El archivo <code>requirements.txt</code> reúne las bibliotecas de lectura de tablas, operaciones matemáticas y recuperación. La celda siguiente las comprueba e instala únicamente cuando falta un paquete o su versión requiere un ajuste para cumplir los requisitos.</p>
+<h2 id="0.-Preparar-el-entorno-y-conocer-el-expediente-%E2%80%94-5-min">0. Preparar el entorno y conocer el expediente — 5 min<a class="anchor-link" href="#0.-Preparar-el-entorno-y-conocer-el-expediente-%E2%80%94-5-min">¶</a></h2><h3 id="0A.-Bibliotecas-del-laboratorio">0A. Bibliotecas del laboratorio<a class="anchor-link" href="#0A.-Bibliotecas-del-laboratorio">¶</a></h3><p>Abre <strong><code>Capitulo01/materiales</code></strong> en Visual Studio Code y, dentro de esa carpeta, abre este notebook. Selecciona el kernel <strong>Python 3.11</strong> (Python 3.11.9).</p>
+<p>El archivo <code>requirements.txt</code> reúne las bibliotecas de lectura de tablas, operaciones matemáticas y recuperación. Quien preparó el equipo ya las instaló con las versiones probadas. La celda siguiente solo lo confirma: lo normal es que cada línea diga <code>Requirement already satisfied</code>.</p>
 </div>
 </div>
 </div>
@@ -7831,8 +7831,8 @@ a.anchor-link {
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="c1"># Instala las dependencias declaradas en el mismo entorno del kernel.</span>
-<span class="c1"># Las versiones compatibles ya instaladas se conservan.</span>
-<span class="o">%</span><span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">r</span> <span class="n">requirements</span><span class="o">.</span><span class="n">txt</span> <span class="o">--</span><span class="n">progress</span><span class="o">-</span><span class="n">bar</span> <span class="n">on</span>
+<span class="c1"># Las versiones ya instaladas se conservan; no muestra avisos de actualización de pip.</span>
+<span class="o">%</span><span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">r</span> <span class="n">requirements</span><span class="o">.</span><span class="n">txt</span> <span class="o">--</span><span class="n">progress</span><span class="o">-</span><span class="n">bar</span> <span class="n">on</span> <span class="o">--</span><span class="n">disable</span><span class="o">-</span><span class="n">pip</span><span class="o">-</span><span class="n">version</span><span class="o">-</span><span class="n">check</span>
 </pre></div>
 </div>
 </div>
