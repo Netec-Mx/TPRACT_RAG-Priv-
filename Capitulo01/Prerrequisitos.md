@@ -25,7 +25,7 @@ El taller se realiza en **Windows Server**, con **Visual Studio Code** ya abiert
 | Python | 3.11.9 |
 | pip | 23.3.2 |
 | NumPy | 1.26.4 |
-| pandas | 2.2.0 |
+| pandas | 2.2.1 |
 | matplotlib | 3.8.2 |
 | scikit-learn | 1.4.0 |
 | ipykernel | 6.29.0 |
@@ -117,14 +117,14 @@ Al final debe verse una línea parecida a `Successfully installed pip-23.3.2`.
 Este comando instala las librerías que usa el cuaderno: tablas, números, gráficos, la búsqueda BM25 y LSA, y el motor que ejecuta las celdas. Son las mismas versiones que indica el archivo `requirements.txt` de los materiales.
 
 ```powershell
-python -m pip install numpy==1.26.4 pandas==2.2.0 matplotlib==3.8.2 scikit-learn==1.4.0 ipykernel==6.29.0 --disable-pip-version-check
+python -m pip install numpy==1.26.4 pandas==2.2.1 matplotlib==3.8.2 scikit-learn==1.4.0 ipykernel==6.29.0 --disable-pip-version-check
 ```
 
 Espere hasta ver `Successfully installed`. Si alguna librería ya estaba en esa versión, el mensaje puede decir que el requisito ya está cumplido. En ambos casos puede seguir.
 
 > **Aviso sobre lo que verá en pantalla:**
 >
-> - La línea `Successfully installed` es larga: además de las cinco librerías, menciona otros paquetes que ellas necesitan (por ejemplo `scipy`, `ipython` o `pyzmq`), cada uno con su propio número de versión. Es normal. Lo importante es que en esa lista aparezcan `numpy-1.26.4`, `pandas-2.2.0`, `matplotlib-3.8.2`, `scikit-learn-1.4.0` e `ipykernel-6.29.0`.
+> - La línea `Successfully installed` es larga: además de las cinco librerías, menciona otros paquetes que ellas necesitan (por ejemplo `scipy`, `ipython` o `pyzmq`), cada uno con su propio número de versión. Es normal. Lo importante es que en esa lista aparezcan `numpy-1.26.4`, `pandas-2.2.1`, `matplotlib-3.8.2`, `scikit-learn-1.4.0` e `ipykernel-6.29.0`.
 > - **No actualice pip ni las librerías.** Si en algún momento ve un mensaje que sugiere una versión más reciente, ignórelo. El taller se probó con las versiones que instalan estos comandos (pip 23.3.2 y las librerías indicadas); use esas.
 
 ### 5. Registrar Python en Visual Studio Code
@@ -251,7 +251,7 @@ Cierre PowerShell, ábralo de nuevo con la misma cuenta y ejecute cada comando p
 - [ ] Ejecute `python --version`. Debe mostrar exactamente `Python 3.11.9` (paso 3).
 - [ ] Ejecute `where.exe python`. La primera línea debe terminar en `\Python311\python.exe` (paso 3).
 - [ ] Ejecute `python -m pip --version`. Debe mostrar `pip 23.3.2` y una ruta que contiene `Python311` (paso 4).
-- [ ] Ejecute este comando. Debe mostrar `numpy 1.26.4`, `pandas 2.2.0`, `matplotlib 3.8.2` y `scikit-learn 1.4.0` (paso 4):
+- [ ] Ejecute este comando. Debe mostrar `numpy 1.26.4`, `pandas 2.2.1`, `matplotlib 3.8.2` y `scikit-learn 1.4.0` (paso 4):
 
   ```powershell
   python -c "import numpy, pandas, matplotlib, sklearn; print('numpy', numpy.__version__); print('pandas', pandas.__version__); print('matplotlib', matplotlib.__version__); print('scikit-learn', sklearn.__version__)"
